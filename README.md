@@ -3,7 +3,7 @@
 **Software engineer — embedded Linux, secure systems and AI pipelines.**
 I help teams ship reliable software, from C/C++ on embedded boards to end-to-end AI pipelines.
 
-📍 Bethlehem, Palestine · working remotely with teams in Europe, North America and the Middle East
+🌍 Working remotely with teams in Europe, North America and the Middle East
 🗣️ English · Français · العربية
 
 ---
